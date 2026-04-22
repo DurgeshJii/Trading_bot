@@ -1,0 +1,12 @@
+2026-04-22 14:14:12,949 - INFO - Placing order: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-04-22 14:14:12,950 - ERROR - General Error: API Secret required for private endpoints
+2026-04-22 14:14:40,554 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 14:14:40,555 - ERROR - General Error: API Secret required for private endpoints
+2026-04-22 14:19:01,963 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 14:19:02,625 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-04-22 14:19:45,118 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 14:19:45,597 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-04-22 14:20:05,647 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 14:20:12,409 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-04-22 14:34:19,787 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 14:34:20,595 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
